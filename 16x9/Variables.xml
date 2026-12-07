@@ -834,10 +834,6 @@
 		<value condition="!String.IsEmpty(ListItem.Rating(imdb))">$INFO[ListItem.Rating(imdb)]</value>
 		<value>$INFO[ListItem.Rating]</value>
 	</variable>
-	<variable name="InfoMainVotesVar">
-		<value condition="!String.IsEmpty(ListItem.Rating(imdb))">$INFO[ListItem.Votes(imdb),, $LOCALIZE[205]]</value>
-		<value>$VAR[RatingAndVotesVar]</value>
-	</variable>
 	<variable name="CustomRottenFreshLabelVar">
 		<value condition="!String.IsEmpty(Container(4800).ListItem.Property(Rating.Tomatoes.Percent))">$INFO[Container(4800).ListItem.Property(Rating.Tomatoes.Percent),,%]</value>
 		<value>$INFO[Window.Property(Rating.Tomatoes.Percent),,%]</value>
