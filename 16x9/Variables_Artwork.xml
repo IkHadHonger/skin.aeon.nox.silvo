@@ -309,7 +309,7 @@
 		<value condition="String.Contains(ListItem.Filename,dvb)">dvb.png</value>
 		<value condition="String.Contains(ListItem.Filename,web-dl) | String.Contains(ListItem.Filename,webdl) | String.Contains(ListItem.Filename,webrip)">web-dl.png</value>
 		<value condition="String.Contains(ListItem.Filename,dvd) | String.IsEqual(ListItem.FileExtension,ifo)">dvd.png</value>
-		<value condition="[String.Contains(ListItem.Filename,bluray) | String.Contains(ListItem.Filename,blu-ray) | String.Contains(ListItem.Filename,bdrip) | String.Contains(ListItem.Filename,brrip) | String.IsEqual(ListItem.FileExtension,bdmv) | String.IsEqual(ListItem.FileExtension,iso) | String.Contains(ListItem.Filename,remux)]">bluray.png</value>
+		<value condition="[String.Contains(ListItem.Filename,bluray) | String.Contains(ListItem.Filename,blu-ray) | String.Contains(ListItem.Filename,bdrip) | String.Contains(ListItem.Filename,brrip) | String.IsEqual(ListItem.FileExtension,bdmv) | String.StartsWith(ListItem.FileNameAndPath,bluray://) | String.EndsWith(ListItem.FileNameAndPath,.bdmv) | String.Contains(ListItem.DecodedFileNameAndPath,/BDMV/) | String.Contains(ListItem.VideoVersionName,blu-ray) | String.Contains(ListItem.VideoVersionName,bluray) | String.IsEqual(ListItem.FileExtension,iso) | String.Contains(ListItem.Filename,remux)]">bluray.png</value>
 		<value>$INFO[ListItem.VideoCodec,,.png]</value>
 	</variable>
 	<variable name="VideoSourceFlagVar">
@@ -332,7 +332,7 @@
 		<value condition="String.Contains(Container(4800).ListItem.Property(FileName),dvb)">dvb.png</value>
 		<value condition="String.Contains(Container(4800).ListItem.Property(FileName),web-dl) | String.Contains(Container(4800).ListItem.Property(FileName),webdl) | String.Contains(Container(4800).ListItem.Property(FileName),webrip)">web-dl.png</value>
 		<value condition="String.Contains(Container(4800).ListItem.Property(FileName),dvd) | String.IsEqual(Container(4800).ListItem.Property(FileExtension),ifo)">dvd.png</value>
-		<value condition="[String.Contains(Container(4800).ListItem.Property(FileName),bluray) | String.Contains(Container(4800).ListItem.Property(FileName),blu-ray) | String.Contains(Container(4800).ListItem.Property(FileName),bdrip) | String.Contains(Container(4800).ListItem.Property(FileName),brrip) | String.IsEqual(Container(4800).ListItem.Property(FileExtension),bdmv) | String.IsEqual(Container(4800).ListItem.Property(FileExtension),iso) | String.Contains(Container(4800).ListItem.Property(FileName),remux)]">bluray.png</value>
+		<value condition="[String.Contains(Container(4800).ListItem.Property(FileName),bluray) | String.Contains(Container(4800).ListItem.Property(FileName),blu-ray) | String.Contains(Container(4800).ListItem.Property(FileName),bdrip) | String.Contains(Container(4800).ListItem.Property(FileName),brrip) | String.IsEqual(Container(4800).ListItem.Property(FileExtension),bdmv) | String.StartsWith(Container(4800).ListItem.Property(Path),bluray://) | String.Contains(Container(4800).ListItem.Property(Path),/BDMV/) | String.EndsWith(Container(4800).ListItem.Property(Path),/BDMV) | String.Contains(Container(4800).ListItem.VideoVersionName,blu-ray) | String.IsEqual(Container(4800).ListItem.Property(FileExtension),iso) | String.Contains(Container(4800).ListItem.Property(FileName),remux)]">bluray.png</value>
 		<value>$INFO[Container(4800).ListItem.VideoCodec,,.png]</value>
 	</variable>
 	<variable name="AudioCodecFlagVar">
