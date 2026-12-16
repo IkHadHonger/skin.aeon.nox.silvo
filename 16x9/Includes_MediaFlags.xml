@@ -468,6 +468,25 @@
 		<control type="grouplist" id="9500">
 			<width>340</width>
 			<orientation>horizontal</orientation>
+			<!-- IMDb -->
+			<control type="group" id="9505">
+				<visible>[!String.IsEmpty(Window(Home).Property(SkinInfo.Online.Rating.imdb)) | !String.IsEmpty(Window(Home).Property(SkinInfo.ListItem.Rating.imdb)) | !String.IsEmpty(ListItem.Rating(imdb))] + !Container.Content(seasons)</visible>
+				<visible>!Skin.HasSetting(DisableFlag_IMDb)</visible>
+				<width>170</width>
+				<control type="image">
+					<width>60</width>
+					<include>MediaFlagValues</include>
+					<texture>logos/imdb.png</texture>
+				</control>
+				<control type="label">
+					<left>75</left>
+					<width>95</width>
+					<height>78</height>
+					<font>font13_bold</font>
+					<textcolor>grey</textcolor>
+					<label>$VAR[IMDbRatingsLabelVar]</label>
+				</control>
+			</control>
 			<!-- RT Critics -->
 			<control type="image">
 				<visible>$EXP[HasOnlyOneRating] + [Control.IsVisible(56) | Control.IsVisible(57) | Control.IsVisible(506)]</visible>
@@ -570,25 +589,6 @@
 					<font>font13_bold</font>
 					<textcolor>grey</textcolor>
 					<label>$VAR[TraktRatingsLabelVar]</label>
-				</control>
-			</control>
-			<!-- IMDb -->
-			<control type="group" id="9505">
-				<visible>[!String.IsEmpty(Window(Home).Property(SkinInfo.Online.Rating.imdb)) | !String.IsEmpty(Window(Home).Property(SkinInfo.ListItem.Rating.imdb))] + !Container.Content(seasons)</visible>
-				<visible>!Skin.HasSetting(DisableFlag_IMDb)</visible>
-				<width>170</width>
-				<control type="image">
-					<width>60</width>
-					<include>MediaFlagValues</include>
-					<texture>logos/imdb.png</texture>
-				</control>
-				<control type="label">
-					<left>75</left>
-					<width>95</width>
-					<height>78</height>
-					<font>font13_bold</font>
-					<textcolor>grey</textcolor>
-					<label>$VAR[IMDbRatingsLabelVar]</label>
 				</control>
 			</control>
 		</control>

@@ -155,7 +155,7 @@ jobs:
           mkdir -p "${DEST}"
           mkdir -p "${DEST}/resources/screenshots"
 
-          rm -f "${DEST}/${ADDON_ID}-"*.zip
+          # Keep previous skin packages available for rollback.
 
           cp "${ZIP_NAME}" "${DEST}/"
           cp addon.xml "${DEST}/addon.xml"
