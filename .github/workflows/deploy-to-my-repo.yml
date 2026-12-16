@@ -178,7 +178,7 @@ jobs:
           import zipfile
           import xml.etree.ElementTree as ET
           base = "https://raw.githubusercontent.com/MikeSiLVO/repository.silvo/main/piers"
-          for addon_id, version in [("script.skin.info.service", "2.0.1~beta13"), ("script.skinshortcuts", "3.0.6~beta1")]:
+          for addon_id, version in [("script.skin.info.service", "2.0.3"), ("script.skinshortcuts", "3.0.7~beta2")]:
               destination = Path("repo-silvo/piers") / addon_id
               destination.mkdir(parents=True, exist_ok=True)
               filename = f"{addon_id}-{version}.zip"
@@ -202,7 +202,7 @@ jobs:
       - name: Generate repository metadata
         run: |
           cd repo-silvo
-          python3 _repo_generator.py
+          python3 _repo_generator.py piers
 
       - name: Commit and push repository
         run: |

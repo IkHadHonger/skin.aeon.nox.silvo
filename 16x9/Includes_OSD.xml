@@ -66,6 +66,19 @@
 				<onclick>ActivateWindow(OSDSubtitleSettings)</onclick>
 				<oninfo>ActivateWindow(SubtitleSearch)</oninfo>
 			</control>
+			<control type="button" id="710">
+				<texturefocus />
+				<font>IconOSDButtons</font>
+				<label></label>
+				<focusedcolor>$VAR[FocusedOSDButtonsColor]</focusedcolor>
+				<textcolor>$VAR[UnfocusedOSDButtonsColor]</textcolor>
+				<shadowcolor>shadow</shadowcolor>
+				<width>100</width>
+				<height>100</height>
+				<onclick>Dialog.Close(VideoOSD)</onclick>
+				<onclick>ActivateWindow(Teletext)</onclick>
+				<visible>VideoPlayer.HasTeletext</visible>
+			</control>
 			<control type="button" id="600">
 				<texturefocus />
 				<font>IconOSDButtons</font>
@@ -481,7 +494,9 @@
 				<shadowcolor>shadow</shadowcolor>
 				<width>100</width>
 				<height>100</height>
+				<onclick>Dialog.Close(VideoOSD)</onclick>
 				<onclick>ActivateWindow(Teletext)</onclick>
+				<visible>VideoPlayer.HasTeletext</visible>
 			</control>
 			<control type="button" id="803">
 				<texturefocus />
@@ -596,6 +611,7 @@
 				<shadowcolor>shadow</shadowcolor>
 				<width>100</width>
 				<height>100</height>
+				<onclick>Dialog.Close(fullscreeninfo,true)</onclick>
 				<onclick>Dialog.Close(VideoOSD)</onclick>
 				<onclick>ActivateWindow(PVROSDChannels)</onclick>
 			</control>
@@ -632,6 +648,7 @@
 				<shadowcolor>shadow</shadowcolor>
 				<width>100</width>
 				<height>100</height>
+				<onclick>Dialog.Close(fullscreeninfo,true)</onclick>
 				<onclick>Dialog.Close(VideoOSD)</onclick>
 				<onclick>ActivateWindow(TVGuide)</onclick>
 			</control>

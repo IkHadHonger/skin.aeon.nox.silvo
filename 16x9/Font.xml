@@ -304,6 +304,16 @@
 			<size>36</size>
 			<linespacing>.8</linespacing>
 		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
+		</font>
 	</fontset>
 	<fontset id="Arial" idloc="31391">
 		<!-- Icons -->
@@ -614,6 +624,16 @@
 			<size>36</size>
 			<linespacing>.8</linespacing>
 		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
+		</font>
 	</fontset>
 	<fontset id="NoTo" idloc="31964">
 		<!-- Icons -->
@@ -920,6 +940,16 @@
 			<filename>PermanentMarker.ttf</filename>
 			<size>36</size>
 			<linespacing>.8</linespacing>
+		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
 		</font>
 	</fontset>
 	<fontset id="Raleway" idloc="31223">
@@ -1228,6 +1258,16 @@
 			<size>36</size>
 			<linespacing>.8</linespacing>
 		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
+		</font>
 	</fontset>
 	<fontset id="Ubuntu Condensed" idloc="31481">
 		<!-- Icons -->
@@ -1534,6 +1574,16 @@
 			<filename>PermanentMarker.ttf</filename>
 			<size>36</size>
 			<linespacing>.8</linespacing>
+		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
 		</font>
 	</fontset>
 	<fontset id="Fira Sans" idloc="31482">
@@ -1842,6 +1892,16 @@
 			<size>36</size>
 			<linespacing>.8</linespacing>
 		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
+		</font>
 	</fontset>
 	<fontset id="Caviar Dreams" idloc="31483">
 		<!-- Icons -->
@@ -2148,6 +2208,16 @@
 			<size>36</size>
 			<linespacing>.8</linespacing>
 		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
+		</font>
 	</fontset>
 	<fontset id="Play Regular" idloc="31484">
 		<!-- Icons -->
@@ -2453,6 +2523,16 @@
 			<filename>PermanentMarker.ttf</filename>
 			<size>36</size>
 			<linespacing>.8</linespacing>
+		</font>
+		<font>
+		    <name>font23_narrow</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>21</size>
+		</font>
+		<font>
+		    <name>font32</name>
+		    <filename>special://xbmc/media/Fonts/arial.ttf</filename>
+		    <size>32</size>
 		</font>
 	</fontset>
 </fonts>

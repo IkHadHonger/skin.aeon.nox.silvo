@@ -30,18 +30,17 @@ jobs:
       - name: Fetch upstream
         run: |
           git remote add upstream https://github.com/MikeSiLVO/skin.aeon.nox.silvo.git
-          git fetch upstream main
-          git fetch origin main
+          git fetch upstream piers
 
       - name: Check for upstream changes
         id: changes
         shell: bash
         run: |
-          LOCAL="$(git rev-parse origin/main)"
-          UPSTREAM="$(git rev-parse upstream/main)"
+          LOCAL="$(git merge-base HEAD upstream/piers)"
+          UPSTREAM="$(git rev-parse upstream/piers)"
 
-          echo "Current main:   ${LOCAL}"
-          echo "Upstream main:  ${UPSTREAM}"
+          echo "Common base:   ${LOCAL}"
+          echo "Upstream piers:  ${UPSTREAM}"
 
           if [ "${LOCAL}" = "${UPSTREAM}" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -51,26 +50,18 @@ jobs:
             echo "New upstream changes detected"
           fi
 
-      - name: Update main from upstream
-        if: steps.changes.outputs.changed == 'true'
-        run: |
-          git checkout -B main origin/main
-          git reset --hard upstream/main
-          git push origin main --force-with-lease
-
       - name: Merge upstream into cube-custom
         if: steps.changes.outputs.changed == 'true'
         run: |
           git checkout cube-custom
-          git merge main --no-edit
+          git merge upstream/piers --no-edit
           git push origin cube-custom
 
       - name: Summary
         run: |
           echo "## Aeon Nox upstream sync" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Upstream: MikeSiLVO/skin.aeon.nox.silvo:main" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Mirror: main" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Upstream: MikeSiLVO/skin.aeon.nox.silvo:piers" >> "$GITHUB_STEP_SUMMARY"
           echo "- Custom branch: cube-custom" >> "$GITHUB_STEP_SUMMARY"
           echo "- Changes detected: ${{ steps.changes.outputs.changed }}" >> "$GITHUB_STEP_SUMMARY"
 
