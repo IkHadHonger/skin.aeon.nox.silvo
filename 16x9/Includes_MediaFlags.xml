@@ -360,14 +360,22 @@
 			<!-- RATINGS (TV shows only) -->
 			<control type="group">
 				<left>0</left>
+<animation effect="slide" end="170,0" time="0" condition="Control.IsVisible(57) + Container.Content(tvshows) + !Control.IsVisible(9501) + !Control.IsVisible(9502) + !Control.IsVisible(9503) + !Control.IsVisible(9504)">Conditional</animation><animation effect="slide" end="170,0" time="0" condition="Control.IsVisible(57) + Container.Content(tvshows) + [String.IsEmpty(ListItem.Studio) | Skin.HasSetting(DisableFlag_TVStudio)]">Conditional</animation>
 				<width>340</width>
 				<height>78</height>
 				<visible>Container.Content(tvshows)</visible>
 				<include>RatingsMediaFlags</include>
 			</control>
-			<!-- STUDIO -->
+			<control type="group" id="98451">
+ <left>340</left><width>170</width><height>78</height>
+ <visible>Control.IsVisible(57) + Container.Content(seasons) + !ListItem.IsParentFolder + !Skin.HasSetting(DisableFlag_IMDb) + String.IsEqual(ListItem.TVShowDBID,Window(Home).Property(Silvo.SeriesID)) + !String.IsEmpty(Window(Home).Property(Silvo.SeriesIMDb))</visible>
+ <animation effect="slide" end="170,0" time="0" condition="String.IsEmpty(ListItem.Studio) | Skin.HasSetting(DisableFlag_TVStudio)">Conditional</animation>
+ <control type="image"><width>60</width><include>MediaFlagValues</include><texture>logos/imdb.png</texture></control>
+ <control type="label" id="98452"><left>75</left><width>95</width><height>78</height><font>font13_bold</font><textcolor>grey</textcolor><label>$INFO[Window(Home).Property(Silvo.SeriesIMDb)]</label></control>
+</control><!-- STUDIO -->
 			<control type="group">
 				<left>340</left>
+<animation effect="slide" end="170,0" time="0" condition="Control.IsVisible(57) + Container.Content(seasons)">Conditional</animation>
 				<width>170</width>
 				<height>78</height>
 				<visible>[[Container.Content(tvshows) + !Control.IsVisible(50)] | Container.Content(seasons)] + !String.IsEmpty(ListItem.Studio) + !Skin.HasSetting(DisableFlag_TVStudio)</visible>
@@ -389,6 +397,7 @@
 			<!-- MPAA -->
 			<control type="image">
 				<left>510</left>
+<animation effect="slide" end="170,0" time="0" condition="Control.IsVisible(57) + Container.Content(seasons)">Conditional</animation>
 				<include>MediaFlagValues</include>
 				<texture fallback="flags/default/mpaa/NR.png">$VAR[MediaFlagsPathVar]/mpaa/$VAR[RatingFlagVar]</texture>
 				<visible>![String.IsEmpty(ListItem.MPAA) + String.StartsWith(Container.FolderPath,plugin://)] + !Skin.HasSetting(DisableFlag_TVMPAA)</visible>
@@ -470,6 +479,7 @@
 			<orientation>horizontal</orientation>
 			<!-- IMDb -->
 			<control type="group" id="9505">
+				<animation effect="slide" end="170,0" time="0" condition="Container.Content(episodes) + Control.IsVisible(506) + !Skin.HasSetting(DisableFlag_EpisodeStudio) + $EXP[NoTMDbRating] + $EXP[NoTraktRating]">Conditional</animation>
 				<visible>[!String.IsEmpty(Window(Home).Property(SkinInfo.Online.Rating.imdb)) | !String.IsEmpty(Window(Home).Property(SkinInfo.ListItem.Rating.imdb)) | !String.IsEmpty(ListItem.Rating(imdb))] + !Container.Content(seasons)</visible>
 				<visible>!Skin.HasSetting(DisableFlag_IMDb)</visible>
 				<width>170</width>
